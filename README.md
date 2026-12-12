@@ -2,6 +2,6 @@
 
 **Make complex things simple. Make simple things visual.**
 
-I study when AI agents can be trusted in real workflows and how to measure where they fall short. As a software engineering undergraduate, I want to turn what I learn into tools people can use.
+I study what makes AI agents reliable enough for real work, and build prototypes to test those ideas. My goal is to turn what works in research into tools people can use and trust.
 
-My broader interests include embodied AI, application design, and opportunities in cross-border commerce. I’m exploring a startup and welcome conversations with fellow builders, researchers, and angel investors who share an interest in applied AI.
+I’m a software engineering undergraduate. My broader interests include embodied AI, application design, and opportunities in cross-border commerce. I’m exploring a startup and welcome conversations with fellow builders, researchers, and angel investors who share an interest in applied AI.
