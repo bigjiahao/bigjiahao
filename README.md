@@ -2,6 +2,6 @@
 
 **Make complex things simple. Make simple things visual.**
 
-I’m a second-year software engineering student working on AI research, with a focus on how to evaluate the reliability of AI agents. I care about asking the right question before building the solution, and about turning research into software people can actually use.
+I study when AI agents can be trusted in real workflows and how to measure where they fall short. As a software engineering undergraduate, I want to turn what I learn into tools people can use.
 
 My broader interests include embodied AI, application design, and opportunities in cross-border commerce. I’m exploring a startup and welcome conversations with fellow builders, researchers, and angel investors who share an interest in applied AI.
