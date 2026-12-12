@@ -1,17 +1,7 @@
-# 阿良
+# A Liang
 
-**把前沿 AI 研究，做成经得起验证的工具。**
+## From AI research to tools people can trust
 
-我是软件工程专业的大二学生，也是 AI 爱好者。我关注多智能体协作和模型评估，尤其想弄清楚一件事：多个模型一起做事时，怎么凭证据判断它们真的把任务做对了？
+I’m a second-year software engineering student exploring how to make AI agents more reliable in real-world use. I’m interested in turning ideas from frontier research into tools developers can use in their everyday work.
 
-## 正在研究与实践
-
-- **多智能体协作**：让不同 AI 工具分工、交接，并按同一套标准验收。
-- **可靠性评估**：用对照实验和可复现的检查，找出哪些方法真能减少错误和返工。
-- **从研究到产品**：把验证有效的方法做成开发者日常能用的工具。我正在为这个方向创业做准备。
-
-## 欢迎交流
-
-如果你也在研究 AI 智能体、做开发者工具，或愿意从真实工作流出发一起试用和打磨，欢迎交流。也欢迎关注 AI 基础工具的天使投资人聊聊这个方向。
-
-<sub>Software engineering sophomore exploring multi-agent AI, evaluation, and developer tools.</sub>
+I’m exploring a startup in this space and would love to connect with fellow builders, researchers, and angel investors interested in practical AI.
